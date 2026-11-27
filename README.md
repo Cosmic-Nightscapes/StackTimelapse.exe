@@ -10,4 +10,8 @@ It's a single Windows app with no install: download it and double-click it. Wind
 SmartScreen may warn because the exe isn't signed (More info > Run anyway).
 The app tells you when a new version is out.
 
+The first start of a new version takes about 10 seconds while it gets itself ready
+(once; it keeps itself in your AppData folder). After that it opens in a few seconds.
+New to it? Leave the switch at the top on **Basic**: it walks you through each step.
+
 What's changed in each version: see the [Releases](https://github.com/steviecarr1/StackTimelapse.exe/releases) page.
