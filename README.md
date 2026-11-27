@@ -4,6 +4,8 @@ Stack Timelapse turns your raw astrophotography subs (DWARF, Seestar and others)
 video of the stack building up, then plays back your editing steps and ends on your
 final image, with optional sky labels and an info card.
 
+This App has been mainly tested throughout production with AstroWizard as the main editing software
+
 **[Download the latest StackTimelapse.exe from Releases](https://github.com/Cosmic-Nightscapes/StackTimelapse.exe/releases/latest/download/StackTimelapse.exe)**
 
 It's a single Windows app with no install: download it and double-click it. Windows
