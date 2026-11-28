@@ -5,6 +5,8 @@ video of the stack building up, then plays back your editing steps and ends on y
 final image, with optional sky labels and an info card.
 
 This App has been mainly tested throughout production with AstroWizard as the main editing software
+For AstroWizard Workflow, you need to retain the Steps files from your AstroWizard project. 
+Launch Stack Timelapse before you begin editing, toggle "Keep the step files" on and set the directory to where they will be created to ensure they dont get deleted
 
 **[Download the latest StackTimelapse.exe from Releases](https://github.com/Cosmic-Nightscapes/StackTimelapse.exe/releases/latest/download/StackTimelapse.exe)**
 
