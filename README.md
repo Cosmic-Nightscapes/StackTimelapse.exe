@@ -19,3 +19,16 @@ The first start of a new version takes about 10 seconds while it gets itself rea
 New to it? Leave the switch at the top on **Basic**: it walks you through each step.
 
 What's changed in each version: see the [Releases](https://github.com/Cosmic-Nightscapes/StackTimelapse.exe/releases) page.
+
+## Credits
+The Atlas and the atlas intro use this sky data:
+- Stars: [HYG database](https://codeberg.org/astronexus/hyg) v4.4
+  (David Nash, astronexus), CC BY-SA 4.0.
+- Deep-sky objects: [OpenNGC](https://github.com/mattiaverga/OpenNGC) (Mattia
+  Verga), CC BY-SA 4.0.
+- Constellation lines, names and the Milky Way:
+  [d3-celestial](https://github.com/ofrohn/d3-celestial) (Olaf Frohn), BSD
+  3-Clause.
+- Sky photos: Digitized Sky Survey (DSS2 colour, STScI) and, for wide views, the
+  Mellinger colour all-sky survey (Axel Mellinger), both through the CDS HiPS
+  service (fetched when needed, not shipped in the exe).
