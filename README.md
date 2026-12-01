@@ -1,4 +1,5 @@
 # Stack Timelapse
+I’d love if you all tag me in your work! I’d love to see all your edits! @Cosmic.Nightscapes
 
 Stack Timelapse turns your raw astrophotography subs (DWARF, Seestar and others) into a
 video of the stack building up, then plays back your editing steps and ends on your
